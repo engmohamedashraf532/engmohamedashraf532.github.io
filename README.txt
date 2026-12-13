@@ -1,0 +1,1 @@
+Open index.html locally. To publish with GitHub Pages, upload the contents of this folder to the repository root and enable Pages. Review all project media and contact details for public sharing before publishing. No external services are required.
